@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "landdata-auction": {
+      "type": "http",
+      "url": "https://mcp.landata.co.kr/mcp"
+    }
+  }
+}
