@@ -66,7 +66,6 @@
 ```
 .claude-plugin/plugin.json
 .claude-plugin/marketplace.json
-.claude-plugin/icon.png
 .mcp.json
 skills/
   auction-finder/SKILL.md
