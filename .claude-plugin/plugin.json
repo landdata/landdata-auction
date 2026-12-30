@@ -1,7 +1,7 @@
 {
   "name": "landdata-auction",
   "displayName": "LandData Auction",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "법원 경매·온비드 공매의 진행 물건과 예정물건, 재개발·재건축 구역 물건 찾기, 권리 자료 읽기, 낙찰 비용·통계, 전국 실거래·토지·아파트·입지 조사를 돕는 랜드데이터 스킬·MCP 도구. Korean court auction, Onbid public sale and real estate research (rights records, costs, statistics, real transactions, land, apartments, development zones) by LandData.",
   "author": {
     "name": "LandData"

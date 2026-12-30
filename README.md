@@ -4,13 +4,9 @@
 
 작업 절차를 담은 스킬과 자료 조회용 MCP 연결이 들어 있습니다.
 
-## 설치
+## 시작하기
 
-클로드 코드에서 아래 한 줄을 입력합니다.
-
-```text
-/plugin install landdata-auction --marketplace landdata/landdata-auction
-```
+클로드의 플러그인 목록에서 「LandData Auction」을 골라 추가합니다. 그다음 아래 사용 예시처럼 물어보시면 됩니다.
 
 ## 제공 스킬
 
@@ -32,21 +28,11 @@
 
 ## 사용 예시
 
-```text
-화성시에서 최저가 3억 이하이고 한 번 이상 유찰된 아파트 경매를 찾아주세요.
-```
-```text
-2025타경1234 물건의 임차인과 등기 권리 순서를 정리해 주세요.
-```
-```text
-이 물건을 3억 2천만 원에 낙찰받으면 세금과 부대비용이 얼마나 들까요?
-```
-```text
-올해 경매 접수 건수와 낙찰 건수를 작년과 비교해 보여주세요.
-```
-```text
-경기도 압류재산 공매 토지 중 지금 입찰할 수 있는 것을 찾아주세요.
-```
+- 화성시에서 최저가 3억 이하이고 한 번 이상 유찰된 아파트 경매를 찾아주세요.
+- 2025타경1234 물건의 임차인과 등기 권리 순서를 정리해 주세요.
+- 이 물건을 3억 2천만 원에 낙찰받으면 세금과 부대비용이 얼마나 들까요?
+- 올해 경매 접수 건수와 낙찰 건수를 작년과 비교해 보여주세요.
+- 경기도 압류재산 공매 토지 중 지금 입찰할 수 있는 것을 찾아주세요.
 
 ## 다루는 범위와 한계
 
@@ -57,25 +43,6 @@
 
 ## 라이선스와 개인정보
 
-이 폴더의 스킬 문서와 설정 파일은 MIT 라이선스입니다(`LICENSE.md`). 랜드데이터 MCP 서버로 제공되는 데이터와 서비스에는 랜드데이터 이용약관이 적용되며, 라이선스는 데이터의 재배포·재판매 권한을 주지 않습니다.
+이 폴더의 문서는 MIT 라이선스입니다. 랜드데이터 MCP 서버로 제공되는 데이터와 서비스에는 랜드데이터 이용약관이 적용되며, 라이선스는 데이터의 재배포·재판매 권한을 주지 않습니다.
 
-- 개인정보처리방침(Privacy): https://mcp.landata.co.kr/guide#privacy
-
-## 구성
-
-```
-.claude-plugin/plugin.json
-.claude-plugin/marketplace.json
-.mcp.json
-skills/
-  auction-finder/SKILL.md
-  public-sale-finder/SKILL.md
-  auction-item-review/SKILL.md
-  bid-cost-estimate/SKILL.md
-  auction-market-stats/SKILL.md
-  redevelopment-and-upcoming/SKILL.md
-  property-research/SKILL.md
-  setup/SKILL.md
-LICENSE.md
-README.md
-```
+[개인정보처리방침(Privacy)](https://mcp.landata.co.kr/guide#privacy)
